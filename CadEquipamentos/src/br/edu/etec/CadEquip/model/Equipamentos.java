@@ -9,12 +9,17 @@ package br.edu.etec.CadEquip.model;
  * @author Admin
  */
 public class Equipamentos {
-    private String Nome;
-    private String Modelo;
+    String Nome;
+    String Modelo;
     
     public Equipamentos(String Nome, String Modelo){
         this.Nome = Nome;
         this.Modelo = Modelo;
     }
+
+   public void exibirDados(){
+       System.out.println("Equipamento: " + Nome + "| Modelo: " + Modelo);
+   }
+    
     
 }
